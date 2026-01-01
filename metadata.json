@@ -1,0 +1,5 @@
+{
+  "name": "JobPulse Android",
+  "description": "A matte-black and cream job monitoring application that tracks LinkedIn, Wellfound, and custom URLs to notify you of new postings instantly.",
+  "requestFramePermissions": []
+}
